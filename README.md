@@ -1,75 +1,27 @@
-<!-- ## Hi there 👋 -->
-
-<!--
-**Ian-wyy/Ian-wyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<h1 align="center">Hi there, I'm Yiyu Wang 👋</h1>
+<h1 align="center">Hi, I'm Yiyu Wang 👋</h1>
 
 <p align="center">
-  🎓 Mechanical Engineering @ SJTU &nbsp;|&nbsp; 🎓 Computer Science @ UMich 
-  <br/>
-  🤖 Researcher in Multi-Robot Systems, Planning, Optimization and 3DGS SLAM
+  <strong>Robot Planning · Manipulation · Continual Learning</strong><br>
+  Computer Science at the University of Michigan · Mechanical Engineering at Shanghai Jiao Tong University
 </p>
 
----
+I study how robots plan and execute long-horizon manipulation tasks, learn reusable skills from experience, and adapt those skills when a task changes. My earlier work focused on heuristic search and routing for heterogeneous robot teams.
 
-### 🧠 About Me
+## Research
 
-- 🎯 I’m currently pursuing a dual-degree in **Mechanical Engineering** at **Shanghai Jiao Tong University (SJTU)** and **Computer Science** at **University of Michigan (UMich)**.
-- 🚀 I am pursuing a **Ph.D. in Robotics** begining in Fall 2027.
-- 🐶 I’m currently conducting research on **multi-robot system**, **heuristic search algorithm**, **neural-symbolic AI** and **coding agent**.
-<!-- - 📝 My recent paper, *HEHA: Hierarchical Planning for Heterogeneous Multi-Robot Exploration, is submitted to **IEEE MRS 2025**. -->
+- **Carnegie Mellon University · [Advanced Agent-Robotics Technology Lab](https://www.cs.cmu.edu/~softagents/)** — As a visiting research intern in Prof. Katia Sycara’s group, I developed a framework for robot coding agents to write, test, and reuse manipulation skills across tasks.
+- **Shanghai Jiao Tong University · [RAP Lab](https://rap-lab.github.io/)** — I developed anytime focal-search algorithms for heterogeneous multi-robot exploration and routing and released PyRCH as a Python package.
+- **University of Michigan · [SSI Lab](https://ssi.robotics.umich.edu/)** — I study how spatial memory can help robot agents retrieve relevant scene information when planning multi-step tasks.
 
----
+## Selected Publications and Software
 
-### 🔧 Skills
+- **[PyRCH: Algorithms and Solvers for Min-Max Constrained Heterogeneous Multi-Robot Routing Problems](https://rap-lab.github.io/documents/publications/2026_IROS_PYRCH_YiyuWang.pdf)** — IROS 2026, first author. [PyPI](https://pypi.org/project/PyRCH/)
+- **[HEHA: Bounded Suboptimal Planning for Constrained Routing and Its Use in Heterogeneous Multi-Robot Exploration of Unknown Environments](https://doi.org/10.1109/TRO.2026.3756226)** — IEEE Transactions on Robotics, 2026, co-first author.
 
-- **Languages**: C/C++, Python, MATLAB  
-- **Tools**: PyTorch, Isaac Lab, ROS, OR-Tools, Git, SolidWorks, tmux
-- **OS**: Linux (Ubuntu), Windows  
-- **Spoken**: Chinese (native), English (fluent)
+## Contact
 
----
-
-### 📄 Resume & Links
-
-
-<!-- - 🔗 [Resume (PDF)](./Wyy_CV.pdf) -->
-- 💼 [LinkedIn](https://www.linkedin.com/feed/)
-<!-- - 💻 [GitHub Projects](https://github.com/Ian-wyy) -->
-
----
-
-<!-- ### 📚 Publications
-
-- **[HEHA: Hierarchical Planning for Heterogeneous Multi-Robot Exploration of Unknown Environments]([arxiv](https://arxiv.org/abs/2510.04161))**  
-  *Longrui Yang*, **Yiyu Wang**, Jingfan Tang, et al.
-
---- -->
-
-### 📫 Contact Me
-
-- 📧 Email: [wangyiyu@umich.edu](mailto:wangyiyu@umich.edu)
-- 📬 Research:
-  - [RAP Lab](https://rap-lab.github.io/), SJTU
-  - [SSI Lab](https://ssi.robotics.umich.edu/), Umich
-- 🌐 GitHub Page: [Ian-wyy.github.io](https://Ian-wyy.github.io) 
-
----
+[Personal website](https://ian-wyy.github.io/) · [LinkedIn](https://www.linkedin.com/in/%E5%A5%95%E7%BE%BD-%E6%B1%AA-046724360/) · [Email](mailto:wangyiyu@umich.edu)
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ian-wyy&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Ian-wyy&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
 </p>
-
